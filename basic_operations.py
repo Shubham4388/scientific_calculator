@@ -1,3 +1,5 @@
+# basic_operations.py
+
 def add(a, b):
     return a + b
 
@@ -9,5 +11,5 @@ def multiply(a, b):
 
 def divide(a, b):
     if b == 0:
-        raise ValueError("Cannot divide by zero")
+        raise ValueError("Division by zero not allowed")
     return a / b
